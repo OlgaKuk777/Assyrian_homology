@@ -1,6 +1,8 @@
 # Assyrian_homology
 The project was created as part of the coursework "Spot the Bot: Development of Methods for Enhancing Lemmatization and Digitization of Photos, Construction of Embeddings for the Assyrian Language"
 
+**РАБОТА ВЕДЁТСЯ**
+
 ## Структура проекта:
 
 process_text_main.ipynb - основной код для запуска препроцессинга художественных текстов + обучение модели для художественных текстов
